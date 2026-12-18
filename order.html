@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Учебная форма заявки на напиток coffeeOK.">
+  <title>Заявка · coffeeOK</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">coffee<span>OK</span><span class="brand__dot" aria-hidden="true">.</span></a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <details class="mobile-menu">
+          <summary>Меню</summary>
+          <ul class="site-nav__list site-nav__list--mobile">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">О напитках</a></li>
+          <li><a class="site-nav__link" href="order.html" aria-current="page">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+        </details>
+        <ul class="site-nav__list site-nav__list--wide">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">О напитках</a></li>
+          <li><a class="site-nav__link" href="order.html" aria-current="page">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container site-main" id="content" tabindex="-1">
+    <header class="page-head"><p class="eyebrow">Заказ напитка</p><h1>Оставить заявку</h1><p>Поля со звёздочкой обязательны. Используйте тестовые данные.</p></header>
+    <div class="order-layout">
+      <section class="order-layout__main" aria-label="Форма и результат заявки">
+        <dialog open class="order-panel" aria-label="Демонстрационная форма заявки">
+          <form class="order-form" method="dialog">
+            <div class="order-form__field">
+              <label for="customer-name">Имя *</label>
+              <input id="customer-name" name="name" autocomplete="given-name" required>
+            </div>
+            <div class="order-form__field">
+              <label for="customer-email">Электронная почта *</label>
+              <input id="customer-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="order-form__field">
+              <label for="customer-phone">Телефон *</label>
+              <input id="customer-phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+            <fieldset class="order-form__options">
+              <legend>Напиток *</legend>
+              <div id="order-espresso"><input type="radio" name="drink" value="espresso" id="choice-espresso" required><label for="choice-espresso">Эспрессо</label></div>
+              <div id="order-flat"><input type="radio" name="drink" value="flat" id="choice-flat"><label for="choice-flat">Флэт уайт</label></div>
+              <div id="order-bumble"><input type="radio" name="drink" value="bumble" id="choice-bumble"><label for="choice-bumble">Бамбл</label></div>
+            </fieldset>
+            <div class="order-form__field">
+              <label for="customer-note">Комментарий</label>
+              <textarea id="customer-note" name="comment" rows="4" placeholder="Например, без сахара"></textarea>
+            </div>
+            <div class="order-form__consent">
+              <input id="customer-consent" type="checkbox" name="consent" required>
+              <label for="customer-consent">Согласие на обработку данных *</label>
+            </div>
+            <div class="actions"><button class="button" type="submit">Отправить заявку</button></div>
+          </form>
+        </dialog>
+        <section class="order-result" aria-labelledby="result-title">
+          <h2 id="result-title">Проверка формы пройдена</h2>
+          <p>Это учебная заявка. Данные остались в браузере.</p>
+          <a class="button" href="catalog.html">Вернуться в меню</a>
+        </section>
+      </section>
+      <aside class="note"><h2>Перед отправкой</h2><p>Форма демонстрирует проверку полей браузером. Для проверки используйте любые вымышленные контакты.</p><a href="catalog.html">Посмотреть меню</a></aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="brand" href="index.html">coffee<span>OK</span><span class="brand__dot" aria-hidden="true">.</span></a>
+      <p>Учебный проект по HTML и CSS</p>
+      <a href="index.html#popular">Популярные напитки</a>
+    </div>
+  </footer>
+</body>
+</html>
+

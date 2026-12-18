@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Состав, объём, вкус и цена напитков coffeeOK.">
+  <title>О напитках · coffeeOK</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">coffee<span>OK</span><span class="brand__dot" aria-hidden="true">.</span></a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <details class="mobile-menu">
+          <summary>Меню</summary>
+          <ul class="site-nav__list site-nav__list--mobile">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html" aria-current="page">О напитках</a></li>
+          <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+        </details>
+        <ul class="site-nav__list site-nav__list--wide">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html" aria-current="page">О напитках</a></li>
+          <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container site-main" id="content" tabindex="-1">
+    <header class="page-head"><p class="eyebrow"><a href="catalog.html">Каталог</a> / Напитки</p><h1>Кофе крупным планом</h1><p>Состав и вкус каждого напитка.</p></header>
+    <nav class="actions" aria-label="Выбор напитка"><a href="#espresso">Эспрессо</a><a href="#flat">Флэт уайт</a><a href="#bumble">Бамбл</a></nav>
+    <article class="drink section" id="espresso">
+      <img class="drink__image" src="images/espresso.webp"
+            srcset="images/espresso-360.webp 360w, images/espresso-540.webp 540w, images/espresso.webp 768w"
+            sizes="(min-width: 768px) min(48vw, 610px), calc(100vw - 32px)"
+            alt="Эспрессо с золотистой пенкой в терракотовой чашке" width="768" height="512">
+      <div class="drink__details">
+        <p class="eyebrow">Классика</p><h2>Эспрессо</h2><p>Двойной шот из зёрен средней обжарки. В чашке — тёмный шоколад и жареный фундук.</p>
+        <table class="drink__table" role="table">
+          <caption>Характеристики · Эспрессо</caption>
+          <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Параметр</th><th role="columnheader" scope="col">Значение</th></tr></thead>
+          <tbody role="rowgroup">
+            <tr role="row"><th role="rowheader" scope="row">Объём</th><td role="cell">30 мл</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Состав</th><td role="cell">Кофе</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Вкусовые ноты</th><td role="cell">Шоколад, фундук</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Подача</th><td role="cell">Горячий</td></tr>
+          </tbody>
+        </table>
+        <div class="actions drink__actions"><strong>150 ₽</strong><a class="button" href="order.html#order-espresso">Оставить заявку</a></div>
+      </div>
+    </article>
+    <article class="drink section" id="flat">
+      <img class="drink__image" src="images/flat.webp"
+            srcset="images/flat-360.webp 360w, images/flat-540.webp 540w, images/flat.webp 768w"
+            sizes="(min-width: 768px) min(48vw, 610px), calc(100vw - 32px)"
+            alt="Флэт уайт с молочной розеткой в светлой чашке" width="768" height="512">
+      <div class="drink__details">
+        <p class="eyebrow">С молоком</p><h2>Флэт уайт</h2><p>Двойной эспрессо и бархатное молоко. Вкус кофе остаётся ярким, а текстура становится мягче.</p>
+        <table class="drink__table" role="table">
+          <caption>Характеристики · Флэт уайт</caption>
+          <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Параметр</th><th role="columnheader" scope="col">Значение</th></tr></thead>
+          <tbody role="rowgroup">
+            <tr role="row"><th role="rowheader" scope="row">Объём</th><td role="cell">180 мл</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Состав</th><td role="cell">Кофе, молоко</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Вкусовые ноты</th><td role="cell">Карамель, какао</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Подача</th><td role="cell">Горячий</td></tr>
+          </tbody>
+        </table>
+        <div class="actions drink__actions"><strong>250 ₽</strong><a class="button" href="order.html#order-flat">Оставить заявку</a></div>
+      </div>
+    </article>
+    <article class="drink section" id="bumble">
+      <img class="drink__image" src="images/bumble.webp"
+            srcset="images/bumble-360.webp 360w, images/bumble-540.webp 540w, images/bumble.webp 768w"
+            sizes="(min-width: 768px) min(48vw, 610px), calc(100vw - 32px)"
+            alt="Бамбл со льдом и долькой апельсина в высоком стакане" width="768" height="512">
+      <div class="drink__details">
+        <p class="eyebrow">Холодный кофе</p><h2>Бамбл</h2><p>Апельсиновый сок со льдом и слоем эспрессо. Перемешайте, чтобы соединить сладость и кофейную горчинку.</p>
+        <table class="drink__table" role="table">
+          <caption>Характеристики · Бамбл</caption>
+          <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Параметр</th><th role="columnheader" scope="col">Значение</th></tr></thead>
+          <tbody role="rowgroup">
+            <tr role="row"><th role="rowheader" scope="row">Объём</th><td role="cell">300 мл</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Состав</th><td role="cell">Кофе, апельсиновый сок, лёд</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Вкусовые ноты</th><td role="cell">Апельсин, карамель</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Подача</th><td role="cell">Холодный</td></tr>
+          </tbody>
+        </table>
+        <div class="actions drink__actions"><strong>290 ₽</strong><a class="button" href="order.html#order-bumble">Оставить заявку</a></div>
+      </div>
+    </article>
+    <a class="back-top" href="#top" aria-label="Наверх">↑</a>
+  </main>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="brand" href="index.html">coffee<span>OK</span><span class="brand__dot" aria-hidden="true">.</span></a>
+      <p>Учебный проект по HTML и CSS</p>
+      <a href="index.html#popular">Популярные напитки</a>
+    </div>
+  </footer>
+</body>
+</html>
+
